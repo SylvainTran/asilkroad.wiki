@@ -1,5 +1,3 @@
-# References
-
 ## Economy management
 
 ## Board games:
