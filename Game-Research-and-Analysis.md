@@ -1,7 +1,7 @@
-From Game Mechanics - Advanced Game Design
-Chapter 4: Internal Economy
-Chapter 9: Economy-Building Games
-Game::Design_Patterns:
+# From Game Mechanics - Advanced Game Design
+## Chapter 4: Internal Economy
+## Chapter 9: Economy-Building Games
+## Game::Design_Patterns:
 
 (i) Construct buildings in game to generate resources The buildings establish economic relationships with each other. The effectiveness of the economy depends on the player's decisions: what buildings he built, where he put them, how much infrastructure connects them together, when he built them, etc.
 
@@ -9,23 +9,23 @@ The landscape contributes to the economy and player have to make the best use of
 
 (ii) In Caesar III, there is a simulated citizenry that demand temples, schools, theaters from the player. These becomes player goals. (iii) There are threats to build against: the player will need city walls, hospitals, to train soldiers...
 
-Game::Scenarios
+## Game::Scenarios
 
 Challenges::Tuning_Levers Opportunities::Tuning_Levers
 
-Game::Goals
+## Game::Goals
 
 In economy building, goals tend to be very long-term and offer many ways to reach them. Players set their own intermediate goals, and for many players, building a stable and growing economy becomes a goal in its own right. Missions consist often in building an economy to achieve a particular state or to exist within limits.
 
-Game::Loop
+## Game::Loop
 
 (i) Production of basic resources: E.g., wheat, fruits, olives, clay, metal These basic resources can be converted to into intermediate products or arms. Residences require these and other goods. The wealthier the citizen, the more tax money (ii) Food::Feed_Population, Food::Build_Units (iii) Gold::Finance_Special_Buildings, Gold::Finance_Research, Gold::Finance_Units
 
-Game::Player_Decisions
+## Game::Player_Decisions
 
 (i) Location of buildings::Production_Rates (Building on fertile grasslands increases food production, rivers increase trade and wealth, hills and mountains offer opportunity to build mines to increase production rates.
 
-Game::AI_Strategies
+## Game::AI_Strategies
 
 (i) Strong_Military::Strategy
 
@@ -35,7 +35,7 @@ This requires producing more raw materials and building close to rivers to speed
 
 Building close to fertile soils rather than high density raw resources area can become a long-term winning strategy.
 
-Case studies
+## Case studies
 Caesar III
 This game makes most of the resource flows visible. Player has to build roads to connect farms to markets and connect houses to workshops. People carrying goods from one place to another are seen. New citizens flow into the city from a particular edge of the map and leave on a different side. The structure of the economy closely resembles the map of the city.
 
@@ -55,32 +55,34 @@ The feedback loop forms the economic structure: this loop exists between residen
 
 (v) This is a game of emergence, with its own rhythm and progression that emerge from both the dynamic game economy and from the scripted events that are unique for every scenario.
 
-First Prototype
+## First Prototype
 This can be done using paper and pen, chips and cards. A board game that is human tested before being simulated with machinations.
 
 Ingredients:
 
-Poker chips
-Paper, pen
-A card
-Flat surface
-Setup:
+- Poker chips
+- Paper, pen
+- A card
+- Flat surface
 
-Create a playing area.
-Communication Theory, Semiotics, Semiotics, Analogous and Symbolic Simulation/Abstraction
+Setup:
+- Create a playing area.
+
+## Communication Theory, Semiotics, Semiotics, Analogous and Symbolic Simulation/Abstraction
 A game that successfully employs causative symbolic simulation can create emergence and shorter sessions of play. Analoguous and symbolic games which are less detailed are not necessarily less meaningful. Symbolic constructions allow, with less iconic messages, to be more applicable outside the particular setting of the game.
 
 This means that analoguous and symbolic games can express something through the game that has value beyond the game and its immediate premise. E.g., Monopoly vs. accurate realistic simulation of real estate market. (Which wouldn't be as entertaining too, unless the goal is a serious or educative game)
 
-Discrete Infinity
+## Discrete Infinity
 The number of elements is not as important as the number of possible connections between the elements. Systems with many meaningful combinations (endless) can be better than more systems.
+i.e., CREATE A LOT OF DEEP MECHANICS WITH ITEM MANUFACTURINg AND PLAYER COMMUNICATION
 
-Games as Art && Multiple Layers
+## Games as Art && Multiple Layers
 Mechanics produce an additional layer of meaning naturally because they communicate through the signals they produce, and through the mechanics that produce the signals.
 
 Bioshock: Physical and Moral Layers, Aesthetic Layer, Political Layer. Provided by mechanics are the physical and moral layers.
 
-Intertextual Irony
+## Intertextual Irony
 Invites audience, no matter the background, into a more reflective attitude about the work. Example: Grand Theft Auto San Andreas's Victim Shop.
 
-References: Caesar III, Civilization, SimCity, AoE, StarCraft, Monopoly
+## References: Caesar III, Civilization, SimCity, AoE, StarCraft, Monopoly
