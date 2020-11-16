@@ -77,3 +77,7 @@ Maybe that reward is literally being able to sit down and see other people. So p
 **11-11-2020**
 
 I sprint hacked stuff to get things done for the deadline tonight. That gave the project a small boost and now we have a bit more in the way of character movement, and camera controls. But especially we now see other players' models. Need to build more. Starting to be concerned about the scaling of player synchronization for animations and interactions...
+
+**16-11-2020**
+
+I almost got the disconnection handler code to work. There is truly a lot of confusion with what data is being passed around. Must simply stuff a bit. Also, got a first user to test the game by ... Wednesday. The brokerage is still missing though...
