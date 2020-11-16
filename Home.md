@@ -50,7 +50,7 @@ Welcome to the asilkroad wiki!
 
 ## Priority TODO 
 $- Fix self-loading
-- Finish deleting disconnected players
+$- Finish deleting disconnected players
 - Fix camera follow position
 - Week 4 stuff (brokerage, SRIs)
 
