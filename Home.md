@@ -48,5 +48,10 @@ Welcome to the asilkroad wiki!
 - Week 8: Polish, UI/UX
 - Week 9: Polish
 
+## Priority TODO 
+- Finish deleting disconnected players
+- Fix camera follow position
+- Week 4 stuff (brokerage, SRIs)
+
 ## UML
 - https://viewer.diagrams.net/?highlight=0000ff&edit=_blank&layers=1&nav=1#G1kwJuY0oVIRCY-CAoj0uzEaifb_XXPqQt
