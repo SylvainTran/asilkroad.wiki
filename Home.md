@@ -49,6 +49,7 @@ Welcome to the asilkroad wiki!
 - Week 9: Polish
 
 ## Priority TODO 
+$- Fix self-loading
 - Finish deleting disconnected players
 - Fix camera follow position
 - Week 4 stuff (brokerage, SRIs)
