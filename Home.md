@@ -51,8 +51,8 @@ Welcome to the asilkroad wiki!
 ## Priority TODO 
 $- Fix self-loading
 $- Finish deleting disconnected players
-- Fix camera follow position
-- Week 4 stuff (brokerage, SRIs)
+- POSTPONE - Fix camera follow position (need a week long sprint)
+====> Week 4 stuff (brokerage, SRIs)
 
 ## UML
 - https://viewer.diagrams.net/?highlight=0000ff&edit=_blank&layers=1&nav=1#G1kwJuY0oVIRCY-CAoj0uzEaifb_XXPqQt
