@@ -21,6 +21,7 @@ Welcome to the asilkroad wiki!
 - v0.3 - Added functioning raycasting on blender gITF objects with custom properties
 - v0.4 - Added raycasting-based movement with rough lerp animation, basic terrain and lighting test, camera follows player
 - v0.5 - Players' models can be seen by others initially
+- v0.6 - Players' movements are synced across the server, camera is still bad, players can trade items to brokerage
 
 ## Major build versions
 - V1: Server <-> Client route and static serve setup, basic public view layout, basic marketboard model, view and controller
