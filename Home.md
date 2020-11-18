@@ -53,7 +53,8 @@ Welcome to the asilkroad wiki!
 $- Fix self-loading
 $- Finish deleting disconnected players
 - POSTPONE - Fix camera follow position (need a week long sprint)
-====> Week 4 stuff (brokerage, SRIs)
+$- Week 4 stuff (brokerage, SRIs)
+- Destroy gathered resource + SRIs
 
 ## UML
 - https://viewer.diagrams.net/?highlight=0000ff&edit=_blank&layers=1&nav=1#G1kwJuY0oVIRCY-CAoj0uzEaifb_XXPqQt
