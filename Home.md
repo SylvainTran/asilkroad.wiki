@@ -1,5 +1,11 @@
 Welcome to the asilkroad wiki!
 
+## Known bugs/annoyances
+- Repeated destroys and instantiations cause the uuid update and the gameModels' delete (to avoid raycast) to fail sometimes.
+To reproduce: repeated resource collect actions (priority 2)
+- Shadows are put on unnecessary meshes on the player's cart and trees (priority 3)
+- Camera doesn't follow player appropriately beyond a certain moved distance (priority 1)
+
 ## Build Status
 - Ongoing (normal workday updates: Tue, Wed, Thurs, Fridays)
 
