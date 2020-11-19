@@ -22,11 +22,12 @@ Welcome to the asilkroad wiki!
 - v0.4 - Added raycasting-based movement with rough lerp animation, basic terrain and lighting test, camera follows player
 - v0.5 - Players' models can be seen by others initially
 - v0.6 - Players' movements are synced across the server, camera is still bad, players can trade items to brokerage
+- v0.7 - Players can destroy resources collectively and trade them. (Buying doesn't really happen yet). Temporary art and lighting. Resources spawn intermittently depending on what's left on the map
 
 ## Major build versions
-- V1: Server <-> Client route and static serve setup, basic public view layout, basic marketboard model, view and controller
+- V1: Server <-> Client route and static serve setup, basic public view layout, basic marketboard model, view and controller (DONE)
 
-- V2:
+- V2: Players without Access Light Mechs, Deeper Manufacture Mechs, 3Cs polished, Brokerage Gallery Stuff (Current)
 
 - V3:
 
