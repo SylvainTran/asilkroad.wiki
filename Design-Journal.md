@@ -81,3 +81,7 @@ I sprint hacked stuff to get things done for the deadline tonight. That gave the
 **16-11-2020**
 
 I almost got the disconnection handler code to work. There is truly a lot of confusion with what data is being passed around. Must simply stuff a bit. Also, got a first user to test the game by ... Wednesday. The brokerage is still missing though...
+
+**18-11-2020**
+
+Man quaternions are cool but I don't get it yet. Music really influences the soul. Um... Need to fix that camera... Trading stuff doesn't really do anything pertinent yet. This is kinda fun (for me). Wonder how far this experiment can go.
